@@ -41,8 +41,8 @@ export default function Navigation() {
         scrolled ? 'glass py-3' : 'bg-transparent py-5'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
+      <div className="max-w-[90rem] mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
+        <div className="flex items-center justify-between gap-6 lg:gap-10 xl:gap-16">
           <Link href="/" className={`flex items-center gap-2 font-bold text-xl ${isDark ? 'text-white' : 'text-gray-900'}`}>
             <Code2 className="w-8 h-8 text-primary-400" />
             <span className="hidden sm:block">KWIZERISEZERANO</span>
