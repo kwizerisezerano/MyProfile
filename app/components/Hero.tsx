@@ -107,9 +107,9 @@ export default function Hero() {
               <div className="relative w-48 h-48 xs:w-56 xs:h-56 sm:w-64 sm:h-64 md:w-72 md:h-72 lg:w-80 lg:h-80 xl:w-96 xl:h-96 rounded-full overflow-hidden glass border-2 border-primary-500/20">
                 {/* Profile Image */}
                 <img 
-                  src="/profile.jpg" 
+                  src="/profile.jpeg" 
                   alt={`${t('navigation.home_name')} Profile`}
-                  className="w-full h-full object-cover object-[50%_30%] scale-125"
+                  className="w-full h-full object-cover object-[50%_12%]"
                 />
               </div>
             </div>
