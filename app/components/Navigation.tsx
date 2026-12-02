@@ -15,6 +15,7 @@ const navItems = [
   { name: 'navigation.services', href: '/services' },
   { name: 'navigation.projects', href: '/projects' },
   { name: 'navigation.experience', href: '/experience' },
+  { name: 'navigation.education', href: '/education' },
   { name: 'navigation.certificates', href: '/certificates' },
   { name: 'navigation.contributions', href: '/contributions' },
   { name: 'navigation.contact', href: '/contact' },
