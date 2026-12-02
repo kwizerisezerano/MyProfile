@@ -6,13 +6,13 @@ import Footer from '../components/Footer'
 export const metadata: Metadata = {
   metadataBase: new URL('https://my-profile-sandy-ten.vercel.app'),
   title: 'Experience - KWIZERISEZERANO | Software Developer',
-  description: 'Professional experience of KWIZERISEZERANO: Back-End Developer at Qonics Inc, Teacher at Lycee Saint Alexandre Sauli de Muhura and Bright Academy TSS. BSc IT at University of Kigali.',
-  keywords: ['Experience', 'Qonics Inc', 'Backend Developer', 'Teacher', 'University of Kigali', 'RP Tumba', 'KWIZERISEZERANO'],
+  description: 'Professional experience of KWIZERISEZERANO: Software Developer at Qonics Inc, Teacher at Lycee Saint Alexandre Sauli de Muhura and Bright Academy TSS. BSc IT at University of Kigali.',
+  keywords: ['Experience', 'Qonics Inc', 'Software Developer', 'Microservices', 'REST APIs', 'KrakenD', 'Teacher', 'University of Kigali', 'RP Tumba', 'KWIZERISEZERANO'],
   authors: [{ name: 'KWIZERISEZERANO' }],
   alternates: { canonical: 'https://my-profile-sandy-ten.vercel.app/experience' },
   openGraph: {
     title: 'Experience - KWIZERISEZERANO | Software Developer',
-    description: 'Back-End Developer at Qonics Inc, Teacher, BSc IT at University of Kigali.',
+    description: 'Software Developer at Qonics Inc, Teacher, BSc IT at University of Kigali.',
     url: 'https://my-profile-sandy-ten.vercel.app/experience',
     type: 'website',
     siteName: 'KWIZERISEZERANO Portfolio',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Experience - KWIZERISEZERANO | Software Developer',
-    description: 'Back-End Developer at Qonics Inc, Teacher, BSc IT at University of Kigali.',
+    description: 'Software Developer at Qonics Inc, Teacher, BSc IT at University of Kigali.',
   },
 }
 

@@ -11,18 +11,18 @@
     "contact": "Wasiliana Nasi"
   },
   "hero": {
-    "badge": "Msanidi wa Back End @ Qonics Inc",
+    "badge": "Msanidi wa Programu @ Qonics Inc",
     "greeting": "KWIZERISE",
     "surname": "ZERANO",
-    "description": "Msanidi wa programu aliyebobea katika Maendeleo ya Backend kwa utaalam katika Golang, Python, Node.js, PHP na teknolojia za wingu. Kujenga mifumo inayoweza kupanuka, salama, na yenye ufanisi.",
+    "description": "Msanidi wa programu aliyebobea katika microservices na maendeleo ya backend, mwenye utaalam katika Go, Fiber, Python, Node.js, PHP, Java na Flutter. Kujenga mifumo inayoweza kupanuka, salama na yenye ufanisi kwa KrakenD, REST APIs, PostgreSQL, MySQL, Redis na Docker.",
     "cta": "Kuhusu Mimi",
     "scroll": "Sogeza chini"
   },
   "about": {
     "title": "Kuhusu",
     "title_highlight": "Mimi",
-    "subtitle": "Msanidi wa programu aliyebobea katika Maendeleo ya Backend kwa utaalam katika Golang, Python, Node.js, PHP na teknolojia za wingu. Kujenga mifumo inayoweza kupanuka, salama, na yenye ufanisi.",
-    "description1": "Hivi sasa, nafanya kazi kama Msanidi wa Back-End katika Qonics Inc, ambapo najikita katika kujenga mifumo yenye ufanisi, salama, na inayoweza kupanuka. Jukumu langu linahusisha maendeleo ya web backend, uchambuzi wa mifumo, na kutoa suluhisho za hali ya juu kusaidia malengo ya biashara.",
+    "subtitle": "Msanidi wa programu aliyebobea katika microservices na maendeleo ya backend, mwenye utaalam katika Go, Fiber, Python, Node.js, PHP, Java na Flutter. Kujenga mifumo inayoweza kupanuka, salama na yenye ufanisi kwa KrakenD, REST APIs, PostgreSQL, MySQL, Redis na Docker.",
+    "description1": "Hivi sasa, nafanya kazi kama Msanidi wa Programu katika Qonics Inc, ambapo najikita katika kujenga microservices zenye ufanisi, salama, na zinazoweza kupanuka. Jukumu langu linahusisha maendeleo ya web backend, usanifu wa REST APIs, uchambuzi wa mifumo, na kutoa suluhisho za hali ya juu kusaidia malengo ya biashara.",
     "description2": "Pamoja na maendeleo, pia nafurahia kushiriki maarifa. Kama Mwalimu katika Lycee Saint Alexandre Sauli de Muhura na Bright Academy TSS, nilifundisha usimbaji unaoendana na mitandao, nikiwapa wanafunzi ujuzi wa vitendo ili kuwaandaa kwa changamoto za ulimwengu wa kweli katika teknolojia.",
     "stats": {
       "years": { "value": "2+", "label": "Miaka ya Uzoefu" },
@@ -31,8 +31,8 @@
     },
     "highlights": {
       "backend": {
-        "title": "Maendeleo ya Back-End",
-        "description": "Kujenga mifumo yenye ufanisi, salama, na inayoweza kupanuka kwa kutumia mifumo na hifadhidata za kisasa"
+        "title": "Microservices na Back-End",
+        "description": "Kusanifu microservices na mifumo ya backend inayoweza kupanuka kwa kutumia lango la API la KrakenD, REST APIs na hifadhidata za kisasa"
       },
       "problem_solving": {
         "title": "Uchambuzi wa Tatizo",
@@ -51,24 +51,25 @@
   "skills": {
     "title": "Ujuzi wa",
     "title_highlight": "Kiufundi",
-    "subtitle": "Utaalam katika teknolojia na mifumo anuwai, kwa kuzingatia maendeleo ya backend na usanifu wa mfumo unaoweza kupanuka.",
+    "subtitle": "Utaalam katika microservices, maendeleo ya backend na usanifu wa mifumo inayoweza kupanuka, kwa kutumia mifumo, malango ya API na hifadhidata za kisasa.",
     "top_skills": "Ujuzi wa Juu",
     "categories": {
       "backend": "Maendeleo ya Backend",
+      "microservices": "Microservices na API",
       "databases": "Hifadhidata",
       "devops": "DevOps na Zana",
-      "expertise": "Utaalam wa Kiufundi"
+      "mobile": "Maendeleo ya Simu"
     },
     "job_titles": [
-      "Msanidi wa Back End",
       "Msanidi wa Programu",
-      "Msanidi wa Maombi",
-      "Mhandisi wa Majaribio ya Programu"
+      "Msanidi wa Back-End",
+      "Msanidi wa Microservices",
+      "Msanidi wa API"
     ],
     "top_skills_list": [
+      "Usanifu wa Microservices",
+      "Maendeleo ya REST API",
       "Maendeleo ya Wavuti ya Back-End",
-      "Uendeshaji wa Back-end",
-      "Maendeleo ya Programu ya Wavuti",
       "Utatuzi wa Kibunifu wa Matatizo",
       "Uchambuzi wa Tatizo"
     ],
@@ -78,6 +79,13 @@
       "php": "PHP",
       "nodejs": "Node.js",
       "fiber": "Fiber",
+      "java": "Java",
+      "flutter": "Flutter",
+      "krakend": "KrakenD",
+      "rest_api": "REST APIs",
+      "microservices": "Microservices",
+      "api_gateway": "Lango la API",
+      "integrations": "Miunganisho",
       "postgresql": "PostgreSQL",
       "mysql": "MySQL",
       "redis": "Redis",
@@ -102,7 +110,13 @@
       "testing": { "title": "Upimaji wa Programu", "description": "Huduma kamili za upimaji zinazohakikisha ubora, uaminifu, na utendaji wa programu zako." },
       "mobile": { "title": "Maendeleo ya Programu ya Simu", "description": "Programu za simu za mkononi za mifumo mbalimbali na asilia kwa vifaa vya iOS na Android." },
       "security": { "title": "Usalama wa Habari", "description": "Kutekeleza mbinu bora za usalama ili kulinda programu na data zako dhidi ya vitisho." },
-      "database": { "title": "Maendeleo ya Hifadhidata", "description": "Kusanifu na kuboresha usanifu wa hifadhidata kwa utendaji, upanuzi, na uaminifu." }
+      "database": { "title": "Maendeleo ya Hifadhidata", "description": "Kusanifu na kuboresha usanifu wa hifadhidata kwa utendaji, upanuzi, na uaminifu." },
+      "microservices": { "title": "Microservices na API", "description": "Kusanifu microservices na REST APIs zinazoweza kupanuka kwa kutumia malango ya API kama KrakenD kwa mifumo iliyosambazwa yenye utendaji wa juu." },
+      "api_gateway": { "title": "Muunganisho wa Lango la API", "description": "Kuunganisha na kusanidi malango ya API kama KrakenD ili kuelekeza, kulinda na kusimamia trafiki kwenye microservices zako." },
+      "email": { "title": "Muunganisho wa Barua Pepe", "description": "Miunganisho ya barua pepe za miamala na uuzaji yenye uwasilishaji wa kuaminika." },
+      "sms": { "title": "Muunganisho wa SMS", "description": "Miunganisho ya SMS na ujumbe kwa OTP, tahadhari na arifa kupitia malango ya kuaminika." },
+      "payment": { "title": "Muunganisho wa Malipo", "description": "Miunganisho salama ya malipo (pesa za simu, kadi) kwa miamala laini." },
+      "ai": { "title": "Muunganisho wa AI", "description": "Kuingiza wasaidizi wa AI na LLM, uendeshaji wa kiotomatiki na vipengele vya akili kwenye programu zako." }
     }
   },
   "projects": {
@@ -187,15 +201,21 @@
       "golang": "Golang",
       "docker": "Docker",
       "postgresql": "PostgreSQL",
-      "redis": "Redis"
+      "redis": "Redis",
+      "microservices": "Microservices",
+      "rest_api": "REST APIs",
+      "krakend": "KrakenD",
+      "api_gateway": "Lango la API",
+      "java": "Java",
+      "flutter": "Flutter"
     },
     "items": {
       "qonics": {
-        "title": "Msanidi wa Back-End",
+        "title": "Msanidi wa Programu",
         "company": "Qonics Inc",
         "location": "Jukumu la Sasa",
         "period": "Sasa",
-        "description": "Kujenga mifumo ya backend yenye ufanisi, salama, na inayoweza kupanuka. Kuzingatia maendeleo ya wavuti, uchambuzi wa mifumo, na kutoa suluhisho za hali ya juu kusaidia malengo ya biashara."
+        "description": "Kujenga microservices na mifumo ya backend yenye ufanisi, salama, na inayoweza kupanuka. Kuzingatia usanifu wa REST API kwa kutumia lango la API la KrakenD, uchambuzi wa mifumo, na kutoa suluhisho za hali ya juu kusaidia malengo ya biashara."
       },
       "ukigali": {
         "title": "Bachelor of Science katika IT",
@@ -246,7 +266,7 @@
     }
   },
   "footer": {
-    "description": "Msanidi wa programu aliyebobea katika Maendeleo ya Backend kwa utaalam katika Golang, Python, Node.js, PHP na teknolojia za wingu. Kujenga mifumo inayoweza kupanuka, salama, na yenye ufanisi.",
+    "description": "Msanidi wa programu aliyebobea katika microservices na maendeleo ya backend, mwenye utaalam katika Go, Fiber, Python, Node.js, PHP, Java na Flutter. Kujenga mifumo inayoweza kupanuka, salama na yenye ufanisi kwa KrakenD, REST APIs, PostgreSQL, MySQL, Redis na Docker.",
     "quick_links": "Viungo vya Haraka",
     "connect": "Wacha Tuungane",
     "connect_desc": "Una mradi akilini? Wacha tujadili jinsi tunavyoweza kufanya kazi pamoja.",

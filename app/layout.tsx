@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   verification: { google: 'llu6iSyV2t715GLUL3_rV1ayr36rSdua8_v0Um_eMsI' },
   openGraph: {
     title: 'KWIZERISEZERANO - Software Developer',
-    description: 'Software Developer specializing in Backend Development with Golang, Python, Node.js, PHP and cloud technologies.',
+    description: 'Software Developer specializing in Microservices and Backend Development with Go, Python, Node.js, PHP, Java, Flutter and KrakenD.',
     url: 'https://my-profile-sandy-ten.vercel.app',
     siteName: 'KWIZERISEZERANO Portfolio',
     locale: 'en_US',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'KWIZERISEZERANO - Software Developer',
-    description: 'Software Developer specializing in Backend Development with Golang, Python, Node.js, PHP and cloud technologies.',
+    description: 'Software Developer specializing in Microservices and Backend Development with Go, Python, Node.js, PHP, Java, Flutter and KrakenD.',
   },
 }
 

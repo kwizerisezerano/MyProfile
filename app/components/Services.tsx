@@ -10,6 +10,11 @@ import {
   Database,
   Bug,
   Layers,
+  Network,
+  Mail,
+  MessageSquare,
+  CreditCard,
+  Bot,
 } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
 
@@ -19,6 +24,36 @@ export default function Services() {
   const { t } = useLanguage()
 
   const services = [
+    {
+      icon: Network,
+      title: t('services.list.microservices.title'),
+      description: t('services.list.microservices.description'),
+    },
+    {
+      icon: Network,
+      title: t('services.list.api_gateway.title'),
+      description: t('services.list.api_gateway.description'),
+    },
+    {
+      icon: Mail,
+      title: t('services.list.email.title'),
+      description: t('services.list.email.description'),
+    },
+    {
+      icon: MessageSquare,
+      title: t('services.list.sms.title'),
+      description: t('services.list.sms.description'),
+    },
+    {
+      icon: CreditCard,
+      title: t('services.list.payment.title'),
+      description: t('services.list.payment.description'),
+    },
+    {
+      icon: Bot,
+      title: t('services.list.ai.title'),
+      description: t('services.list.ai.description'),
+    },
     {
       icon: Smartphone,
       title: t('services.list.android.title'),

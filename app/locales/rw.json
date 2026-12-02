@@ -11,18 +11,18 @@
     "contact": "Twandikire"
   },
   "hero": {
-    "badge": "Umukannyi wa Porogaramu (Back End) @ Qonics Inc",
+    "badge": "Umukannyi wa Porogaramu @ Qonics Inc",
     "greeting": "KWIZERISE",
     "surname": "ZERANO",
-    "description": "Umukannyi wa porogaramu uzobereye mu gukora inyuma ya porogaramu (Backend) akoresheje Golang, Python, Node.js, PHP n'ikoranabuhanga rya cloud. Gukora sisitemu nini, itekanye kandi ikora neza.",
+    "description": "Umukannyi wa porogaramu uzobereye muri microservices no mu iterambere rya backend, ufite ubumenyi muri Go, Fiber, Python, Node.js, PHP, Java na Flutter. Gukora sisitemu zaguka, zitekanye kandi zikora neza hakoreshejwe KrakenD, REST APIs, PostgreSQL, MySQL, Redis na Docker.",
     "cta": "Ibyerekeye Njye",
     "scroll": "Manuka hasi"
   },
   "about": {
     "title": "Ibyerekeye",
     "title_highlight": "Njye",
-    "subtitle": "Umukannyi wa porogaramu uzobereye  mu gukora inyuma ya porogaramu (Backend) akoresheje Golang, Python, Node.js, PHP n'ikoranabuhanga rya cloud. Gukora sisitemu nini, itekanye kandi ikora neza.",
-    "description1": "Kugeza ubu, nkorera muri Qonics Inc nka Back-End Developer, aho nshyira imbaraga mu gukora sisitemu zikora neza, zitekanye kandi zaguka. Inshingano zanjye zirimo iterambere rya web backend, gusesengura sisitemu, no gutanga ibisubizo bifite ireme kugira ngo dushyigikire intego z'ubucuruzi.",
+    "subtitle": "Umukannyi wa porogaramu uzobereye muri microservices no mu iterambere rya backend, ufite ubumenyi muri Go, Fiber, Python, Node.js, PHP, Java na Flutter. Gukora sisitemu zaguka, zitekanye kandi zikora neza hakoreshejwe KrakenD, REST APIs, PostgreSQL, MySQL, Redis na Docker.",
+    "description1": "Kugeza ubu, nkorera muri Qonics Inc nka Software Developer, aho nshyira imbaraga mu gukora microservices zikora neza, zitekanye kandi zaguka. Inshingano zanjye zirimo iterambere rya web backend, gushushanya REST APIs, gusesengura sisitemu, no gutanga ibisubizo bifite ireme kugira ngo dushyigikire intego z'ubucuruzi.",
     "description2": "Usibye iterambere, nishimira no gusangira ubumenyi. Nka mwarimu muri Lycee Saint Alexandre Sauli de Muhura no muri Bright Academy TSS, nigishije gukora porogaramu bijyanye n'imiyoboro y'ikoranabuhanga, naha abanyeshuri ubumenyi ngiro kugira ngo babashe guhangana n'imbogamizi zo mu isi ya tekinoloji.",
     "stats": {
       "years": { "value": "2+", "label": "Imyaka y'Inararibonye" },
@@ -31,8 +31,8 @@
     },
     "highlights": {
       "backend": {
-        "title": "Iterambere rya Back-End",
-        "description": "Gukora sisitemu zikora neza, zitekanye kandi zaguka hakoreshejwe uburyo n'ububiko bw'amakuru bigezweho"
+        "title": "Microservices na Back-End",
+        "description": "Gushushanya microservices na sisitemu za backend zaguka hakoreshejwe urwobo rwa API rwa KrakenD, REST APIs n'ububiko bw'amakuru bugezweho"
       },
       "problem_solving": {
         "title": "Gusesengura Ibibazo",
@@ -51,24 +51,25 @@
   "skills": {
     "title": "Ubumenyi bwa",
     "title_highlight": "Tekiniki",
-    "subtitle": "Inzobere mu kumenya ikoranabuhanga n'uburyo butandukanye, hibandwa ku iterambere rya backend n'imyubakire ya sisitemu zaguka.",
+    "subtitle": "Inzobere muri microservices, iterambere rya backend n'imyubakire ya sisitemu zaguka, hakoreshejwe uburyo bugezweho, urwobo rwa API n'ububiko bw'amakuru.",
     "top_skills": "Ubumenyi bw'Imena",
     "categories": {
       "backend": "Iterambere rya Backend",
+      "microservices": "Microservices na API",
       "databases": "Ububiko bw'Amakuru",
       "devops": "DevOps n'Ibikoresho",
-      "expertise": "Inzobere muri Tekiniki"
+      "mobile": "Iterambere rya Porogaramu zigendanwa"
     },
     "job_titles": [
-      "Umukannyi wa Back End",
       "Umukannyi wa Porogaramu",
-      "Umukannyi w'Izindi Porogaramu",
-      "Inzobere mu Gupima Porogaramu"
+      "Umukannyi wa Back-End",
+      "Umukannyi wa Microservices",
+      "Umukannyi wa API"
     ],
     "top_skills_list": [
+      "Imvubakire ya Microservices",
+      "Iterambere rya REST API",
       "Iterambere rya Web Back-End",
-      "Imikorere ya Back-end",
-      "Iterambere rya Porogaramu za Web",
       "Gukemura Ibibazo mu Buryo Buhanga",
       "Gusesengura Ibibazo"
     ],
@@ -78,6 +79,13 @@
       "php": "PHP",
       "nodejs": "Node.js",
       "fiber": "Fiber",
+      "java": "Java",
+      "flutter": "Flutter",
+      "krakend": "KrakenD",
+      "rest_api": "REST APIs",
+      "microservices": "Microservices",
+      "api_gateway": "Urwobo rwa API",
+      "integrations": "Guhuza Sisitemu",
       "postgresql": "PostgreSQL",
       "mysql": "MySQL",
       "redis": "Redis",
@@ -102,7 +110,13 @@
       "testing": { "title": "Gupima Porogaramu", "description": "Serivisi zuzuye zo gupima porogaramu zizera ireme, kwizerwa, n'imikorere myiza ya porogaramu zawe." },
       "mobile": { "title": "Iterambere rya Porogaramu zigendanwa", "description": "Porogaramu zigendanwa zikora ku mbuga zitandukanye (iOS na Android)." },
       "security": { "title": "Umutekano w'Amakuru", "description": "Gushyira mu bikorwa uburyo bwiza bw'umutekano kugira ngo urinde porogaramu n'amakuru yawe." },
-      "database": { "title": "Iterambere ry'Ububiko bw'Amakuru", "description": "Gushushanya no kunoza imyubakire y'ububiko bw'amakuru kugira ngo zikore neza, zaguke kandi zizerwe." }
+      "database": { "title": "Iterambere ry'Ububiko bw'Amakuru", "description": "Gushushanya no kunoza imyubakire y'ububiko bw'amakuru kugira ngo zikore neza, zaguke kandi zizerwe." },
+      "microservices": { "title": "Microservices na API", "description": "Gushushanya microservices na REST APIs zaguka hakoreshejwe urwobo rwa API nka KrakenD ku sisitemu zisabana zikora neza." },
+      "api_gateway": { "title": "Guhuza Urwobo rwa API", "description": "Guhuza no gutunganya urwobo rwa API nka KrakenD kugira ngo wohereze, urinde kandi ucunge ubwikorezi mu ma-microservice yawe." },
+      "email": { "title": "Guhuza Imeyili", "description": "Guhuza imeyili z'ubucuruzi n'ubwamamazabikorwa buizewe." },
+      "sms": { "title": "Guhuza SMS", "description": "Guhuza SMS n'ubutumwa kuri OTP, ibimenyesha n'amatangazo binyuze mu nzira zizewe." },
+      "payment": { "title": "Guhuza Ubwishyu", "description": "Guhuza ubwishyu butekanye (amafaranga y'ikoranabuhanga, amakarita) ku bucuruzi bworoshye." },
+      "ai": { "title": "Guhuza AI", "description": "Gushiramo abafasha ba AI na LLM, ibikorwa byikora n'ibintu by'ubwenge mu porogaramu zawe." }
     }
   },
   "projects": {
@@ -187,15 +201,21 @@
       "golang": "Golang",
       "docker": "Docker",
       "postgresql": "PostgreSQL",
-      "redis": "Redis"
+      "redis": "Redis",
+      "microservices": "Microservices",
+      "rest_api": "REST APIs",
+      "krakend": "KrakenD",
+      "api_gateway": "Urwobo rwa API",
+      "java": "Java",
+      "flutter": "Flutter"
     },
     "items": {
       "qonics": {
-        "title": "Back-End Developer",
+        "title": "Software Developer",
         "company": "Qonics Inc",
         "location": "Akazi k'ubu",
         "period": "Kugeza ubu",
-        "description": "Gukora sisitemu za backend zikora neza, zitekanye kandi zaguka. Kwibanda ku iterambere rya web, gusesengura sisitemu, no gutanga ibisubizo byiza."
+        "description": "Gukora microservices na sisitemu za backend zikora neza, zitekanye kandi zaguka. Kwibanda ku gushushanya REST API hakoreshejwe urwobo rwa API rwa KrakenD, gusesengura sisitemu, no gutanga ibisubizo byiza."
       },
       "ukigali": {
         "title": "Bachelor of Science muri IT",
@@ -246,7 +266,7 @@
     }
   },
   "footer": {
-    "description": "Umukannyi wa porogaramu uzobereye  mu gukora inyuma ya porogaramu (Backend) akoresheje Golang, Python, Node.js, PHP n'ikoranabuhanga rya cloud. Gukora sisitemu nini, itekanye kandi ikora neza.",
+    "description": "Umukannyi wa porogaramu uzobereye muri microservices no mu iterambere rya backend, ufite ubumenyi muri Go, Fiber, Python, Node.js, PHP, Java na Flutter. Gukora sisitemu zaguka, zitekanye kandi zikora neza hakoreshejwe KrakenD, REST APIs, PostgreSQL, MySQL, Redis na Docker.",
     "quick_links": "Inzira za Hafi",
     "connect": "Tuvugane",
     "connect_desc": "Ufite umushinga utekereza? Tuganire uburyo twakorana.",

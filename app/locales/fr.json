@@ -11,18 +11,18 @@
     "contact": "Contactez-moi"
   },
   "hero": {
-    "badge": "Développeur Back-End @ Qonics Inc",
+    "badge": "Développeur Logiciel @ Qonics Inc",
     "greeting": "KWIZERISE",
     "surname": "ZERANO",
-    "description": "Développeur logiciel spécialisé dans le développement Backend avec une expertise en Golang, Python, Node.js, PHP et les technologies cloud. Création de systèmes évolutifs, sécurisés et efficaces.",
+    "description": "Développeur logiciel spécialisé dans les microservices et le développement backend, avec une expertise en Go, Fiber, Python, Node.js, PHP, Java et Flutter. Création de systèmes évolutifs, sécurisés et efficaces avec KrakenD, les API REST, PostgreSQL, MySQL, Redis et Docker.",
     "cta": "À Propos de Moi",
     "scroll": "Défiler vers le bas"
   },
   "about": {
     "title": "À Propos de",
     "title_highlight": "Moi",
-    "subtitle": "Développeur logiciel spécialisé dans le développement Backend avec une expertise en Golang, Python, Node.js, PHP et les technologies cloud. Création de systèmes évolutifs, sécurisés et efficaces.",
-    "description1": "Actuellement, je travaille en tant que développeur Back-End chez Qonics Inc, où je me concentre sur la création de systèmes efficaces, sécurisés et évolutifs. Mon rôle implique le développement web backend, l'analyse de systèmes et la fourniture de solutions de haute qualité pour soutenir les objectifs commerciaux.",
+    "subtitle": "Développeur logiciel spécialisé dans les microservices et le développement backend, avec une expertise en Go, Fiber, Python, Node.js, PHP, Java et Flutter. Création de systèmes évolutifs, sécurisés et efficaces avec KrakenD, les API REST, PostgreSQL, MySQL, Redis et Docker.",
+    "description1": "Actuellement, je travaille en tant que développeur logiciel chez Qonics Inc, où je me concentre sur la création de microservices efficaces, sécurisés et évolutifs. Mon rôle implique le développement web backend, la conception d'API REST, l'analyse de systèmes et la fourniture de solutions de haute qualité pour soutenir les objectifs commerciaux.",
     "description2": "Parallèlement au développement, j'aime aussi partager mes connaissances. En tant qu'enseignant au Lycée Saint Alexandre Sauli de Muhura et à la Bright Academy TSS, j'ai enseigné le codage aligné sur les réseaux, dotant les étudiants de compétences pratiques pour les préparer aux défis du monde réel de la technologie.",
     "stats": {
       "years": { "value": "2+", "label": "Ans d'Expérience" },
@@ -31,8 +31,8 @@
     },
     "highlights": {
       "backend": {
-        "title": "Développement Back-End",
-        "description": "Création de systèmes efficaces, sécurisés et évolutifs à l'aide de frameworks et de bases de données modernes"
+        "title": "Microservices et Back-End",
+        "description": "Conception de microservices et de systèmes backend évolutifs avec la passerelle API KrakenD, les API REST et des bases de données modernes"
       },
       "problem_solving": {
         "title": "Analyse de Problèmes",
@@ -51,24 +51,25 @@
   "skills": {
     "title": "Compétences",
     "title_highlight": "Techniques",
-    "subtitle": "Expertise dans plusieurs technologies et frameworks, avec un accent sur le développement backend et l'architecture de systèmes évolutifs.",
+    "subtitle": "Expertise dans les microservices, le développement backend et l'architecture de systèmes évolutifs, à l'aide de frameworks, de passerelles API et de bases de données modernes.",
     "top_skills": "Meilleures Compétences",
     "categories": {
       "backend": "Développement Backend",
+      "microservices": "Microservices et API",
       "databases": "Bases de Données",
       "devops": "DevOps et Outils",
-      "expertise": "Expertise Technique"
+      "mobile": "Développement Mobile"
     },
     "job_titles": [
-      "Développeur Back End",
       "Développeur Logiciel",
-      "Développeur d'Applications",
-      "Ingénieur de Tests Logiciels"
+      "Développeur Back-End",
+      "Développeur Microservices",
+      "Développeur API"
     ],
     "top_skills_list": [
+      "Architecture de Microservices",
+      "Développement d'API REST",
       "Développement Web Back-End",
-      "Opérations Back-end",
-      "Développement d'Applications Web",
       "Résolution Créative de Problèmes",
       "Analyse de Problèmes"
     ],
@@ -78,6 +79,13 @@
       "php": "PHP",
       "nodejs": "Node.js",
       "fiber": "Fiber",
+      "java": "Java",
+      "flutter": "Flutter",
+      "krakend": "KrakenD",
+      "rest_api": "API REST",
+      "microservices": "Microservices",
+      "api_gateway": "Passerelle API",
+      "integrations": "Intégrations",
       "postgresql": "PostgreSQL",
       "mysql": "MySQL",
       "redis": "Redis",
@@ -102,7 +110,13 @@
       "testing": { "title": "Tests de Logiciels", "description": "Services de tests complets garantissant la qualité, la fiabilité et les performances de vos applications." },
       "mobile": { "title": "Développement d'Applications Mobiles", "description": "Applications mobiles multiplateformes et natives pour les appareils iOS et Android." },
       "security": { "title": "Sécurité de l'Information", "description": "Mise en œuvre des meilleures pratiques de sécurité pour protéger vos applications et vos données contre les menaces." },
-      "database": { "title": "Développement de Bases de Données", "description": "Conception et optimisation d'architectures de bases de données pour la performance, l'évolutivité et la fiabilité." }
+      "database": { "title": "Développement de Bases de Données", "description": "Conception et optimisation d'architectures de bases de données pour la performance, l'évolutivité et la fiabilité." },
+      "microservices": { "title": "Microservices et API", "description": "Conception de microservices et d'API REST évolutifs avec des passerelles API comme KrakenD pour des systèmes distribués à haute performance." },
+      "api_gateway": { "title": "Intégration de passerelle API", "description": "Intégration et configuration de passerelles API comme KrakenD pour acheminer, sécuriser et gérer le trafic entre vos microservices." },
+      "email": { "title": "Intégration Email", "description": "Intégrations email transactionnelles et marketing avec une livraison fiable et personnalisée." },
+      "sms": { "title": "Intégration SMS", "description": "Intégrations SMS et messagerie pour les OTP, alertes et notifications via des passerelles fiables." },
+      "payment": { "title": "Intégration de paiement", "description": "Intégrations sécurisées de passerelles de paiement (mobile money, cartes) pour des transactions fluides." },
+      "ai": { "title": "Intégration IA", "description": "Intégration d'assistants IA et LLM, d'automatisation et de fonctionnalités intelligentes dans vos applications." }
     }
   },
   "projects": {
@@ -187,15 +201,21 @@
       "golang": "Golang",
       "docker": "Docker",
       "postgresql": "PostgreSQL",
-      "redis": "Redis"
+      "redis": "Redis",
+      "microservices": "Microservices",
+      "rest_api": "API REST",
+      "krakend": "KrakenD",
+      "api_gateway": "Passerelle API",
+      "java": "Java",
+      "flutter": "Flutter"
     },
     "items": {
       "qonics": {
-        "title": "Développeur Back-End",
+        "title": "Développeur Logiciel",
         "company": "Qonics Inc",
         "location": "Rôle Actuel",
         "period": "Présent",
-        "description": "Création de systèmes backend efficaces, sécurisés et évolutifs. Accent sur le développement web, l'analyse de systèmes et la fourniture de solutions de haute qualité pour soutenir les objectifs commerciaux."
+        "description": "Création de microservices et de systèmes backend efficaces, sécurisés et évolutifs. Accent sur la conception d'API REST avec la passerelle API KrakenD, l'analyse de systèmes et la fourniture de solutions de haute qualité pour soutenir les objectifs commerciaux."
       },
       "ukigali": {
         "title": "Baccalauréat ès sciences en informatique",
@@ -246,7 +266,7 @@
     }
   },
   "footer": {
-    "description": "Développeur logiciel spécialisé dans le développement Backend avec une expertise en Golang, Python, Node.js, PHP et les technologies cloud. Création de systèmes évolutifs, sécurisés et efficaces.",
+    "description": "Développeur logiciel spécialisé dans les microservices et le développement backend, avec une expertise en Go, Fiber, Python, Node.js, PHP, Java et Flutter. Création de systèmes évolutifs, sécurisés et efficaces avec KrakenD, les API REST, PostgreSQL, MySQL, Redis et Docker.",
     "quick_links": "Liens Rapides",
     "connect": "Connectons-nous",
     "connect_desc": "Vous avez un projet en tête ? Discutons de la manière dont nous pouvons travailler ensemble.",

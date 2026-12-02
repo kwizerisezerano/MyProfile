@@ -41,7 +41,7 @@ export default function Navigation() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2 text-white font-bold text-xl">
+          <Link href="/" className={`flex items-center gap-2 font-bold text-xl ${isDark ? 'text-white' : 'text-gray-900'}`}>
             <Code2 className="w-8 h-8 text-primary-400" />
             <span className="hidden sm:block">KWIZERISEZERANO</span>
           </Link>

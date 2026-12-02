@@ -18,7 +18,16 @@ export default function Experience() {
       location: t('experience.items.qonics.location'),
       period: t('experience.items.qonics.period'),
       description: t('experience.items.qonics.description'),
-      skills: [t('experience.skill_tags.golang'), t('experience.skill_tags.docker'), t('experience.skill_tags.postgresql'), t('experience.skill_tags.redis')],
+      skills: [
+        t('experience.skill_tags.golang'),
+        t('experience.skill_tags.microservices'),
+        t('experience.skill_tags.rest_api'),
+        t('experience.skill_tags.krakend'),
+        t('experience.skill_tags.api_gateway'),
+        t('experience.skill_tags.docker'),
+        t('experience.skill_tags.postgresql'),
+        t('experience.skill_tags.redis'),
+      ],
     },
     
     // Education (Most Recent First)

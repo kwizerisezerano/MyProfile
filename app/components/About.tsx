@@ -73,10 +73,10 @@ export default function About() {
                 {t('about.subtitle')}
               </p>
               <p className="text-gray-300 leading-relaxed mb-6">
-                {t('about.description1').split('Back-End Developer at Qonics Inc').map((part, i, arr) => (
+                {t('about.description1').split('Software Developer at Qonics Inc').map((part, i, arr) => (
                   <React.Fragment key={i}>
                     {part}
-                    {i < arr.length - 1 && <span className="text-primary-400 font-medium">Back-End Developer at Qonics Inc</span>}
+                    {i < arr.length - 1 && <span className="text-primary-400 font-medium">Software Developer at Qonics Inc</span>}
                   </React.Fragment>
                 ))}
               </p>

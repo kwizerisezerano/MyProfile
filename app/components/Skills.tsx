@@ -16,10 +16,21 @@ export default function Skills() {
       name: t('skills.categories.backend'),
       skills: [
         { name: t('skills.skill_names.golang'), level: 90 },
-        { name: t('skills.skill_names.python'), level: 85 },
-        { name: t('skills.skill_names.php'), level: 80 },
-        { name: t('skills.skill_names.nodejs'), level: 85 },
         { name: t('skills.skill_names.fiber'), level: 85 },
+        { name: t('skills.skill_names.python'), level: 85 },
+        { name: t('skills.skill_names.nodejs'), level: 85 },
+        { name: t('skills.skill_names.php'), level: 80 },
+        { name: t('skills.skill_names.java'), level: 75 },
+      ],
+    },
+    {
+      name: t('skills.categories.microservices'),
+      skills: [
+        { name: t('skills.skill_names.microservices'), level: 88 },
+        { name: t('skills.skill_names.rest_api'), level: 90 },
+        { name: t('skills.skill_names.krakend'), level: 82 },
+        { name: t('skills.skill_names.api_gateway'), level: 82 },
+        { name: t('skills.skill_names.integrations'), level: 85 },
       ],
     },
     {
@@ -41,10 +52,9 @@ export default function Skills() {
       ],
     },
     {
-      name: t('skills.categories.expertise'),
+      name: t('skills.categories.mobile'),
       skills: [
-        { name: t('skills.skill_names.nodejs'), level: 85 },
-        { name: t('skills.skill_names.version_control'), level: 90 },
+        { name: t('skills.skill_names.flutter'), level: 80 },
       ],
     },
   ]

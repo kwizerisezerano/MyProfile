@@ -11,18 +11,18 @@
     "contact": "Get In Touch"
   },
   "hero": {
-    "badge": "Back End Developer @ Qonics Inc",
+    "badge": "Software Developer @ Qonics Inc",
     "greeting": "KWIZERISE",
     "surname": "ZERANO",
-    "description": "Software Developer specializing in Backend Development with expertise in Golang, Python, Node.js, PHP and cloud technologies. Building scalable, secure, and efficient systems.",
+    "description": "Software Developer specializing in Microservices and Backend Development with expertise in Go, Fiber, Python, Node.js, PHP, Java and Flutter. Building scalable, secure and efficient systems with KrakenD, REST APIs, PostgreSQL, MySQL, Redis and Docker.",
     "cta": "About Me",
     "scroll": "Scroll down"
   },
   "about": {
     "title": "About",
     "title_highlight": "Me",
-    "subtitle": "Software Developer specializing in Backend Development with expertise in Golang, Python, Node.js, PHP and cloud technologies. Building scalable, secure, and efficient systems.",
-    "description1": "Currently, I am working as a Back-End Developer at Qonics Inc, where I focus on building efficient, secure, and scalable systems. My role involves backend web development, system analysis, and delivering high-quality solutions to support business goals.",
+    "subtitle": "Software Developer specializing in Microservices and Backend Development with expertise in Go, Fiber, Python, Node.js, PHP, Java and Flutter. Building scalable, secure and efficient systems with KrakenD, REST APIs, PostgreSQL, MySQL, Redis and Docker.",
+    "description1": "Currently, I am working as a Software Developer at Qonics Inc, where I focus on building efficient, secure, and scalable microservices. My role involves backend web development, REST API design, system analysis, and delivering high-quality solutions to support business goals.",
     "description2": "Alongside development, I also enjoy sharing knowledge. As a Teacher at Lycee Saint Alexandre Sauli de Muhura and Bright Academy TSS, I taught coding aligned with networking, equipping students with practical skills to prepare them for real-world challenges in technology.",
     "stats": {
       "years": { "value": "2+", "label": "Years Experience" },
@@ -31,8 +31,8 @@
     },
     "highlights": {
       "backend": {
-        "title": "Back-End Development",
-        "description": "Building efficient, secure, and scalable systems using modern frameworks and databases"
+        "title": "Microservices & Backend",
+        "description": "Designing scalable microservices and backend systems with KrakenD API gateway, REST APIs and modern databases"
       },
       "problem_solving": {
         "title": "Problem Analysis",
@@ -51,24 +51,25 @@
   "skills": {
     "title": "Technical",
     "title_highlight": "Skills",
-    "subtitle": "Expertise across multiple technologies and frameworks, with a focus on backend development and scalable system architecture.",
+    "subtitle": "Expertise across microservices, backend development and scalable system architecture, using modern frameworks, API gateways and databases.",
     "top_skills": "Top Skills",
     "categories": {
       "backend": "Backend Development",
+      "microservices": "Microservices & APIs",
       "databases": "Databases",
       "devops": "DevOps & Tools",
-      "expertise": "Technical Expertise"
+      "mobile": "Mobile Development"
     },
     "job_titles": [
-      "Back End Developer",
       "Software Developer",
-      "Application Developer",
-      "Software Test Engineer"
+      "Back-End Developer",
+      "Microservices Developer",
+      "API Developer"
     ],
     "top_skills_list": [
+      "Microservices Architecture",
+      "REST API Development",
       "Back-End Web Development",
-      "Back-end Operations",
-      "Web Application Development",
       "Creative Problem Solving",
       "Problem Analysis"
     ],
@@ -78,6 +79,13 @@
       "php": "PHP",
       "nodejs": "Node.js",
       "fiber": "Fiber",
+      "java": "Java",
+      "flutter": "Flutter",
+      "krakend": "KrakenD",
+      "rest_api": "REST APIs",
+      "microservices": "Microservices",
+      "api_gateway": "API Gateway",
+      "integrations": "Integrations",
       "postgresql": "PostgreSQL",
       "mysql": "MySQL",
       "redis": "Redis",
@@ -102,7 +110,13 @@
       "testing": { "title": "Software Testing", "description": "Comprehensive testing services ensuring quality, reliability, and performance of your applications." },
       "mobile": { "title": "Mobile App Development", "description": "Cross-platform and native mobile applications for iOS and Android devices." },
       "security": { "title": "Information Security", "description": "Implementing security best practices to protect your applications and data from threats." },
-      "database": { "title": "Database Development", "description": "Designing and optimizing database architectures for performance, scalability, and reliability." }
+      "database": { "title": "Database Development", "description": "Designing and optimizing database architectures for performance, scalability, and reliability." },
+      "microservices": { "title": "Microservices & APIs", "description": "Designing scalable microservices and REST APIs with API gateways like KrakenD for high-performance distributed systems." },
+      "api_gateway": { "title": "API Gateway Integration", "description": "Integrating and configuring API gateways like KrakenD to route, secure and manage traffic across your microservices." },
+      "email": { "title": "Email Integration", "description": "Transactional and marketing email integrations with reliable, branded delivery." },
+      "sms": { "title": "SMS Integration", "description": "SMS and messaging integrations for OTPs, alerts and notifications through reliable gateways." },
+      "payment": { "title": "Payment Integration", "description": "Secure payment gateway integrations (mobile money, cards) for seamless transactions." },
+      "ai": { "title": "AI Integration", "description": "Embedding AI and LLM-powered assistants, automation and intelligent features into your applications." }
     }
   },
   "projects": {
@@ -187,15 +201,21 @@
       "golang": "Golang",
       "docker": "Docker",
       "postgresql": "PostgreSQL",
-      "redis": "Redis"
+      "redis": "Redis",
+      "microservices": "Microservices",
+      "rest_api": "REST APIs",
+      "krakend": "KrakenD",
+      "api_gateway": "API Gateway",
+      "java": "Java",
+      "flutter": "Flutter"
     },
     "items": {
       "qonics": {
-        "title": "Back-End Developer",
+        "title": "Software Developer",
         "company": "Qonics Inc",
         "location": "Current Role",
         "period": "Present",
-        "description": "Building efficient, secure, and scalable backend systems. Focus on web development, system analysis, and delivering high-quality solutions to support business goals."
+        "description": "Building efficient, secure, and scalable microservices and backend systems. Focus on REST API design with KrakenD API gateway, system analysis, and delivering high-quality solutions to support business goals."
       },
       "ukigali": {
         "title": "Bachelor of Science in IT",
@@ -246,7 +266,7 @@
     }
   },
   "footer": {
-    "description": "Software Developer specializing in Backend Development with expertise in Golang, Python, Node.js, PHP and cloud technologies. Building scalable, secure, and efficient systems.",
+    "description": "Software Developer specializing in Microservices and Backend Development with expertise in Go, Fiber, Python, Node.js, PHP, Java and Flutter. Building scalable, secure and efficient systems with KrakenD, REST APIs, PostgreSQL, MySQL, Redis and Docker.",
     "quick_links": "Quick Links",
     "connect": "Let's Connect",
     "connect_desc": "Have a project in mind? Let's discuss how we can work together.",

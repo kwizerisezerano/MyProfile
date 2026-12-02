@@ -11,18 +11,18 @@
     "contact": "Contacto"
   },
   "hero": {
-    "badge": "Desarrollador Back End @ Qonics Inc",
+    "badge": "Desarrollador de Software @ Qonics Inc",
     "greeting": "KWIZERISE",
     "surname": "ZERANO",
-    "description": "Desarrollador de software especializado en desarrollo Backend con experiencia en Golang, Python, Node.js, PHP y tecnologías en la nube. Construyendo sistemas escalables, seguros y eficientes.",
+    "description": "Desarrollador de software especializado en microservicios y desarrollo backend, con experiencia en Go, Fiber, Python, Node.js, PHP, Java y Flutter. Construyendo sistemas escalables, seguros y eficientes con KrakenD, API REST, PostgreSQL, MySQL, Redis y Docker.",
     "cta": "Sobre mí",
     "scroll": "Desplázate hacia abajo"
   },
   "about": {
     "title": "Sobre",
     "title_highlight": "mí",
-    "subtitle": "Desarrollador de software especializado en desarrollo Backend con experiencia en Golang, Python, Node.js, PHP y tecnologías en la nube. Construyendo sistemas escalables, seguros y eficientes.",
-    "description1": "Actualmente, trabajo como desarrollador Back-End en Qonics Inc, donde me enfoco en construir sistemas eficientes, seguros y escalables. Mi función implica el desarrollo web backend, el análisis de sistemas y la entrega de soluciones de alta calidad para respaldar los objetivos comerciales.",
+    "subtitle": "Desarrollador de software especializado en microservicios y desarrollo backend, con experiencia en Go, Fiber, Python, Node.js, PHP, Java y Flutter. Construyendo sistemas escalables, seguros y eficientes con KrakenD, API REST, PostgreSQL, MySQL, Redis y Docker.",
+    "description1": "Actualmente, trabajo como desarrollador de software en Qonics Inc, donde me enfoco en construir microservicios eficientes, seguros y escalables. Mi función implica el desarrollo web backend, el diseño de API REST, el análisis de sistemas y la entrega de soluciones de alta calidad para respaldar los objetivos comerciales.",
     "description2": "Además del desarrollo, también disfruto compartiendo conocimientos. Como profesor en el Lycée Saint Alexandre Sauli de Muhura y en la Bright Academy TSS, enseñé programación alineada con redes, dotando a los estudiantes de habilidades prácticas para prepararlos para los desafíos del mundo real en tecnología.",
     "stats": {
       "years": { "value": "2+", "label": "Años de Experiencia" },
@@ -31,8 +31,8 @@
     },
     "highlights": {
       "backend": {
-        "title": "Desarrollo Back-End",
-        "description": "Construyendo sistemas eficientes, seguros y escalables utilizando frameworks y bases de datos modernos"
+        "title": "Microservicios y Back-End",
+        "description": "Diseñando microservicios y sistemas backend escalables con la puerta de enlace API KrakenD, API REST y bases de datos modernas"
       },
       "problem_solving": {
         "title": "Análisis de problemas",
@@ -51,24 +51,25 @@
   "skills": {
     "title": "Habilidades",
     "title_highlight": "Técnicas",
-    "subtitle": "Experiencia en múltiples tecnologías y frameworks, con un enfoque en el desarrollo backend y arquitectura de sistemas escalables.",
+    "subtitle": "Experiencia en microservicios, desarrollo backend y arquitectura de sistemas escalables, utilizando frameworks, puertas de enlace API y bases de datos modernos.",
     "top_skills": "Habilidades Principales",
     "categories": {
       "backend": "Desarrollo Backend",
+      "microservices": "Microservicios y API",
       "databases": "Bases de Datos",
       "devops": "DevOps y Herramientas",
-      "expertise": "Experiencia Técnica"
+      "mobile": "Desarrollo Móvil"
     },
     "job_titles": [
-      "Desarrollador Back End",
       "Desarrollador de Software",
-      "Desarrollador de Aplicaciones",
-      "Ingeniero de Pruebas de Software"
+      "Desarrollador Back-End",
+      "Desarrollador de Microservicios",
+      "Desarrollador de API"
     ],
     "top_skills_list": [
+      "Arquitectura de Microservicios",
+      "Desarrollo de API REST",
       "Desarrollo Web Back-End",
-      "Operaciones Back-end",
-      "Desarrollo de Aplicaciones Web",
       "Resolución Creativa de Problemas",
       "Análisis de Problemas"
     ],
@@ -78,6 +79,13 @@
       "php": "PHP",
       "nodejs": "Node.js",
       "fiber": "Fiber",
+      "java": "Java",
+      "flutter": "Flutter",
+      "krakend": "KrakenD",
+      "rest_api": "API REST",
+      "microservices": "Microservicios",
+      "api_gateway": "Puerta de enlace API",
+      "integrations": "Integraciones",
       "postgresql": "PostgreSQL",
       "mysql": "MySQL",
       "redis": "Redis",
@@ -102,7 +110,13 @@
       "testing": { "title": "Pruebas de Software", "description": "Servicios de pruebas integrales que garantizan la calidad, confiabilidad y rendimiento de sus aplicaciones." },
       "mobile": { "title": "Desarrollo de Aplicaciones Móviles", "description": "Aplicaciones móviles nativas y multiplataforma para dispositivos iOS y Android." },
       "security": { "title": "Seguridad de la Información", "description": "Implementación de mejores prácticas de seguridad para proteger sus aplicaciones y datos de amenazas." },
-      "database": { "title": "Desarrollo de Bases de Datos", "description": "Diseño y optimización de arquitecturas de bases de datos para rendimiento, escalabilidad y confiabilidad." }
+      "database": { "title": "Desarrollo de Bases de Datos", "description": "Diseño y optimización de arquitecturas de bases de datos para rendimiento, escalabilidad y confiabilidad." },
+      "microservices": { "title": "Microservicios y API", "description": "Diseñando microservicios y API REST escalables con puertas de enlace API como KrakenD para sistemas distribuidos de alto rendimiento." },
+      "api_gateway": { "title": "Integración de puerta de enlace API", "description": "Integración y configuración de puertas de enlace API como KrakenD para enrutar, proteger y gestionar el tráfico entre tus microservicios." },
+      "email": { "title": "Integración de Email", "description": "Integraciones de email transaccional y marketing con entrega fiable y personalizada." },
+      "sms": { "title": "Integración de SMS", "description": "Integraciones de SMS y mensajería para OTP, alertas y notificaciones a través de pasarelas fiables." },
+      "payment": { "title": "Integración de Pagos", "description": "Integraciones seguras de pasarelas de pago (dinero móvil, tarjetas) para transacciones fluidas." },
+      "ai": { "title": "Integración de IA", "description": "Integración de asistentes de IA y LLM, automatización y funciones inteligentes en tus aplicaciones." }
     }
   },
   "projects": {
@@ -187,15 +201,21 @@
       "golang": "Golang",
       "docker": "Docker",
       "postgresql": "PostgreSQL",
-      "redis": "Redis"
+      "redis": "Redis",
+      "microservices": "Microservicios",
+      "rest_api": "API REST",
+      "krakend": "KrakenD",
+      "api_gateway": "Puerta de enlace API",
+      "java": "Java",
+      "flutter": "Flutter"
     },
     "items": {
       "qonics": {
-        "title": "Desarrollador Back-End",
+        "title": "Desarrollador de Software",
         "company": "Qonics Inc",
         "location": "Rol Actual",
         "period": "Presente",
-        "description": "Construyendo sistemas backend eficientes, seguros y escalables. Enfoque en desarrollo web, análisis de sistemas y entrega de soluciones de alta calidad para respaldar los objetivos comerciales."
+        "description": "Construyendo microservicios y sistemas backend eficientes, seguros y escalables. Enfoque en el diseño de API REST con la puerta de enlace API KrakenD, el análisis de sistemas y la entrega de soluciones de alta calidad para respaldar los objetivos comerciales."
       },
       "ukigali": {
         "title": "Licenciatura en TI",
@@ -246,7 +266,7 @@
     }
   },
   "footer": {
-    "description": "Desarrollador de software especializado en desarrollo Backend con experiencia en Golang, Python, Node.js, PHP y tecnologías en la nube. Construyendo sistemas escalables, seguros y eficientes.",
+    "description": "Desarrollador de software especializado en microservicios y desarrollo backend, con experiencia en Go, Fiber, Python, Node.js, PHP, Java y Flutter. Construyendo sistemas escalables, seguros y eficientes con KrakenD, API REST, PostgreSQL, MySQL, Redis y Docker.",
     "quick_links": "Enlaces Rápidos",
     "connect": "Conectemos",
     "connect_desc": "¿Tiene un proyecto en mente? Hablemos de cómo podemos trabajar juntos.",
