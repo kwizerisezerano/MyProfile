@@ -7,6 +7,7 @@
     "services": "Serivisi",
     "projects": "Imishinga",
     "experience": "Inararibonye",
+    "education": "Uburezi",
     "certificates": "Impamyabumenyi",
     "contributions": "Ibyo Twakoze",
     "contact": "Twandikire"
@@ -172,13 +173,8 @@
     }
   },
   "experience": {
-    "title": "Inararibonye &",
-    "title_highlight": "Uburezi",
-    "subtitle": "Urugendo rw'akazi mu nganda n'uruhare mu burezi.",
-    "sections": {
-      "work": "Akazi & Kwigisha",
-      "education": "Uburezi"
-    },
+    "title": "Inararibonye",
+    "subtitle": "Urugendo rw'akazi mu nganda no kubaka sisitemu zikura.",
     "types": {
       "work": "Umwuga",
       "teaching": "Kwigisha",
@@ -278,6 +274,11 @@
         }
       }
     }
+  },
+  "education": {
+    "title": "Uburezi",
+    "title_highlight": "& Amateka",
+    "subtitle": "Impamyabumenyi n'ubumenyi bw'amashuri."
   },
   "certificates": {
     "title": "Impamyabumenyi",

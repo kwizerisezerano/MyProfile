@@ -7,6 +7,7 @@
     "services": "Servicios",
     "projects": "Proyectos",
     "experience": "Experiencia",
+    "education": "Educación",
     "certificates": "Certificados",
     "contributions": "Contribuciones",
     "contact": "Contacto"
@@ -172,13 +173,8 @@
     }
   },
   "experience": {
-    "title": "Experiencia y",
-    "title_highlight": "Educación",
-    "subtitle": "Trayectoria profesional que abarca experiencia en la industria y contribuciones educativas.",
-    "sections": {
-      "work": "Trabajo y Enseñanza",
-      "education": "Educación"
-    },
+    "title": "Experiencia",
+    "subtitle": "Trayectoria profesional y experiencia en la industria construyendo sistemas escalables.",
     "types": {
       "work": "Profesional",
       "teaching": "Enseñanza",
@@ -278,6 +274,11 @@
         }
       }
     }
+  },
+  "education": {
+    "title": "Educación",
+    "title_highlight": "y Trayectoria",
+    "subtitle": "Titulaciones y diplomas académicos."
   },
   "certificates": {
     "title": "Certificados",

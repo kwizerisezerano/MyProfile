@@ -7,6 +7,7 @@
     "services": "Services",
     "projects": "Projects",
     "experience": "Experience",
+    "education": "Education",
     "certificates": "Certificates",
     "contributions": "Contributions",
     "contact": "Get In Touch"
@@ -172,13 +173,8 @@
     }
   },
   "experience": {
-    "title": "Experience &",
-    "title_highlight": "Education",
-    "subtitle": "Professional journey spanning industry experience and educational contributions.",
-    "sections": {
-      "work": "Work & Teaching",
-      "education": "Education"
-    },
+    "title": "Experience",
+    "subtitle": "Professional journey and industry experience building scalable systems.",
     "types": {
       "work": "Professional",
       "teaching": "Teaching",
@@ -278,6 +274,11 @@
         }
       }
     }
+  },
+  "education": {
+    "title": "Education",
+    "title_highlight": "& Background",
+    "subtitle": "Academic qualifications, degrees and diplomas."
   },
   "certificates": {
     "title": "Certificates",

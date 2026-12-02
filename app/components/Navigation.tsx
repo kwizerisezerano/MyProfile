@@ -48,7 +48,7 @@ export default function Navigation() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-4 xl:gap-6">
+          <div className="hidden md:flex items-center gap-3 xl:gap-5">
             {navItems.map((item) => (
               item.name === 'navigation.contact' ? (
                 <Link

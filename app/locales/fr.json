@@ -7,6 +7,7 @@
     "services": "Services",
     "projects": "Projets",
     "experience": "Expérience",
+    "education": "Éducation",
     "certificates": "Certificats",
     "contributions": "Contributions",
     "contact": "Contactez-moi"
@@ -172,13 +173,8 @@
     }
   },
   "experience": {
-    "title": "Expérience et",
-    "title_highlight": "Éducation",
-    "subtitle": "Parcours professionnel couvrant l'expérience industrielle et les contributions éducatives.",
-    "sections": {
-      "work": "Travail et Enseignement",
-      "education": "Éducation"
-    },
+    "title": "Expérience",
+    "subtitle": "Parcours professionnel et expérience industrielle dans la conception de systèmes évolutifs.",
     "types": {
       "work": "Professionnel",
       "teaching": "Enseignement",
@@ -278,6 +274,11 @@
         }
       }
     }
+  },
+  "education": {
+    "title": "Éducation",
+    "title_highlight": "et Parcours",
+    "subtitle": "Diplômes et qualifications académiques."
   },
   "certificates": {
     "title": "Certificats",

@@ -14,6 +14,7 @@ export default function Footer() {
     { name: t('navigation.home'), href: '/' },
     { name: t('navigation.about'), href: '/about' },
     { name: t('navigation.experience'), href: '/experience' },
+    { name: t('navigation.education'), href: '/education' },
     { name: t('navigation.projects'), href: '/projects' },
     { name: t('navigation.certificates'), href: '/certificates' },
     { name: t('navigation.contact'), href: '/contact' },

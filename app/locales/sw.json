@@ -7,6 +7,7 @@
     "services": "Huduma",
     "projects": "Miradi",
     "experience": "Uzoefu",
+    "education": "Elimu",
     "certificates": "Vyeti",
     "contributions": "Michango",
     "contact": "Wasiliana Nasi"
@@ -172,13 +173,8 @@
     }
   },
   "experience": {
-    "title": "Uzoefu na",
-    "title_highlight": "Elimu",
-    "subtitle": "Safari ya kitaaluma inayojumuisha uzoefu wa tasnia na michango ya kielimu.",
-    "sections": {
-      "work": "Kazi na Kufundisha",
-      "education": "Elimu"
-    },
+    "title": "Uzoefu",
+    "subtitle": "Safari ya kitaaluma na uzoefu wa tasnia katika kujenga mifumo inayoweza kukua.",
     "types": {
       "work": "Kitaaluma",
       "teaching": "Kufundisha",
@@ -278,6 +274,11 @@
         }
       }
     }
+  },
+  "education": {
+    "title": "Elimu",
+    "title_highlight": "na Historia",
+    "subtitle": "Sifa za kitaaluma, shahada na diploma."
   },
   "certificates": {
     "title": "Vyeti",
