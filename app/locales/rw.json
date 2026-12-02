@@ -253,14 +253,36 @@
         "period": "",
         "description": "Natanze uburezi bwuzuye mu gukora porogaramu, ntegura abanyeshuri ku kazi k'ejo hazaza mu tekinoloji."
       }
+    },
+    "documents": {
+      "title": "Impamyabumenyi n'Inyandiko",
+      "view": "Reba Inyandiko",
+      "items": {
+        "advanced_diploma": {
+          "title": "Impamyabumenyi Ihanitse mu Ikoranabuhanga",
+          "issuer": "RP Tumba",
+          "meta": "Icyiciro cya mbere",
+          "description": "Narangije Impamyabumenyi Ihanitse mu Ikoranabuhanga n'icyiciro cya mbere, harimo sisitemu za mudasobwa, porogaramu no gukemura ibibazo by'ikoranabuhanga."
+        },
+        "secondary_diploma": {
+          "title": "Impamyabumenyi A2 mu Gukora Porogaramu",
+          "issuer": "Lycée Sainte Alexandre Sauli de Muhura",
+          "meta": "Amanota: A",
+          "description": "Narangije Impamyabumenyi A2 mu Gukora Porogaramu n'urufatiro rukomeye mu kubaka porogaramu, imiyoboro no gucunga ububiko bw'amakuru."
+        },
+        "transcript": {
+          "title": "Inyandiko y'Amanota mu Ikoranabuhanga",
+          "issuer": "RP Tumba",
+          "meta": "Inyandiko y'Amasomo",
+          "description": "Inyandiko yemewe y'amanota yerekana ibice, amanota n'ibisubizo bya porogaramu y'Ikoranabuhanga."
+        }
+      }
     }
   },
   "certificates": {
     "title": "Impamyabumenyi",
-    "title_highlight": "& Inyandiko",
-    "subtitle": "Inyandiko z'amasomo, impamyabumenyi n'ibyemezo by'umwuga.",
+    "subtitle": "Impamyabumenyi n'ibyemezo by'umwuga.",
     "featured_badge": "Icyemezo cy'Umwuga",
-    "documents_title": "Inyandiko z'Amasomo",
     "view": "Reba Inyandiko",
     "items": {
       "ef_set": {
@@ -268,24 +290,6 @@
         "issuer": "EF Education First",
         "level": "Urwego 16 – Byisumbuyeho",
         "description": "Nabonye Icyemezo cy'Icyongereza EF SET Urwego 16 – Byisumbuyeho, byerekana ubumenyi bukomeye bw'Icyongereza mu gusoma, gutega amatwi, gusobanukirwa no kuvugana."
-      },
-      "advanced_diploma": {
-        "title": "Impamyabumenyi Ihanitse mu Ikoranabuhanga",
-        "issuer": "RP Tumba",
-        "meta": "Icyiciro cya mbere",
-        "description": "Narangije Impamyabumenyi Ihanitse mu Ikoranabuhanga n'icyiciro cya mbere, harimo sisitemu za mudasobwa, porogaramu no gukemura ibibazo by'ikoranabuhanga."
-      },
-      "secondary_diploma": {
-        "title": "Impamyabumenyi A2 mu Gukora Porogaramu",
-        "issuer": "Lycée Sainte Alexandre Sauli de Muhura",
-        "meta": "Amanota: A",
-        "description": "Narangije Impamyabumenyi A2 mu Gukora Porogaramu n'urufatiro rukomeye mu kubaka porogaramu, imiyoboro no gucunga ububiko bw'amakuru."
-      },
-      "transcript": {
-        "title": "Inyandiko y'Amanota mu Ikoranabuhanga",
-        "issuer": "RP Tumba",
-        "meta": "Inyandiko y'Amasomo",
-        "description": "Inyandiko yemewe y'amanota yerekana ibice, amanota n'ibisubizo bya porogaramu y'Ikoranabuhanga."
       }
     }
   },

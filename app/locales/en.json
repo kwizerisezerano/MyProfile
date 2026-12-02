@@ -253,14 +253,36 @@
         "period": "",
         "description": "Delivered comprehensive coding education integrated with networking concepts, preparing students for technology careers."
       }
+    },
+    "documents": {
+      "title": "Diplomas & Documents",
+      "view": "View Document",
+      "items": {
+        "advanced_diploma": {
+          "title": "Advanced Diploma in Information Technology",
+          "issuer": "RP Tumba",
+          "meta": "First Class",
+          "description": "Completed the Advanced Diploma in Information Technology with First Class honors, covering IT systems, programming and technical problem-solving."
+        },
+        "secondary_diploma": {
+          "title": "Diploma A2 in Software Development",
+          "issuer": "Lycée Sainte Alexandre Sauli de Muhura",
+          "meta": "Grade: A",
+          "description": "Completed the Diploma A2 in Software Development with strong foundations in programming, networking and database management."
+        },
+        "transcript": {
+          "title": "Transcript in Information Technology",
+          "issuer": "RP Tumba",
+          "meta": "Academic Record",
+          "description": "Official academic transcript listing the modules, credits and results of the Information Technology program."
+        }
+      }
     }
   },
   "certificates": {
     "title": "Certificates",
-    "title_highlight": "& Documents",
-    "subtitle": "Academic documents, diplomas and professional certificates.",
+    "subtitle": "Professional certificates and credentials.",
     "featured_badge": "Professional Certificate",
-    "documents_title": "Academic Documents",
     "view": "View Document",
     "items": {
       "ef_set": {
@@ -268,24 +290,6 @@
         "issuer": "EF Education First",
         "level": "Level 16 – Upper Advanced",
         "description": "Achieved EF SET English Certificate Level 16 – Upper Advanced, demonstrating strong English proficiency in reading, listening, comprehension, and communication."
-      },
-      "advanced_diploma": {
-        "title": "Advanced Diploma in Information Technology",
-        "issuer": "RP Tumba",
-        "meta": "First Class",
-        "description": "Completed the Advanced Diploma in Information Technology with First Class honors, covering IT systems, programming and technical problem-solving."
-      },
-      "secondary_diploma": {
-        "title": "Diploma A2 in Software Development",
-        "issuer": "Lycée Sainte Alexandre Sauli de Muhura",
-        "meta": "Grade: A",
-        "description": "Completed the Diploma A2 in Software Development with strong foundations in programming, networking and database management."
-      },
-      "transcript": {
-        "title": "Transcript in Information Technology",
-        "issuer": "RP Tumba",
-        "meta": "Academic Record",
-        "description": "Official academic transcript listing the modules, credits and results of the Information Technology program."
       }
     }
   },

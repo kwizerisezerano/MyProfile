@@ -253,14 +253,36 @@
         "period": "",
         "description": "Nilitoa elimu kamili ya usimbaji iliyounganishwa na dhana za mitandao, nikiwaandaa wanafunzi kwa taaluma za teknolojia."
       }
+    },
+    "documents": {
+      "title": "Diploma na Nyaraka",
+      "view": "Angalia Nyaraka",
+      "items": {
+        "advanced_diploma": {
+          "title": "Diploma ya Juu katika Teknolojia ya Habari",
+          "issuer": "RP Tumba",
+          "meta": "Daraja la Kwanza",
+          "description": "Nilikamilisha Diploma ya Juu katika Teknolojia ya Habari kwa heshima ya Daraja la Kwanza, ikijumuisha mifumo ya TEHAMA, programu na utatuzi wa matatizo ya kiufundi."
+        },
+        "secondary_diploma": {
+          "title": "Diploma A2 katika Ukuzaji wa Programu",
+          "issuer": "Lycée Sainte Alexandre Sauli de Muhura",
+          "meta": "Alama: A",
+          "description": "Nilikamilisha Diploma A2 katika Ukuzaji wa Programu kwa misingi imara ya upangaji programu, mitandao na usimamizi wa hifadhidata."
+        },
+        "transcript": {
+          "title": "Rekodi ya Masomo katika Teknolojia ya Habari",
+          "issuer": "RP Tumba",
+          "meta": "Rekodi ya Kitaaluma",
+          "description": "Rekodi rasmi ya masomo inayoorodhesha moduli, mikopo na matokeo ya programu ya Teknolojia ya Habari."
+        }
+      }
     }
   },
   "certificates": {
     "title": "Vyeti",
-    "title_highlight": "& Nyaraka",
-    "subtitle": "Nyaraka za kitaaluma, diploma na vyeti vya kitaaluma.",
+    "subtitle": "Vyeti na ithibati vya kitaaluma.",
     "featured_badge": "Cheti cha Kitaaluma",
-    "documents_title": "Nyaraka za Kitaaluma",
     "view": "Angalia Nyaraka",
     "items": {
       "ef_set": {
@@ -268,24 +290,6 @@
         "issuer": "EF Education First",
         "level": "Ngazi 16 – Juu ya Juu",
         "description": "Nilipata Cheti cha Kiingereza EF SET Ngazi 16 – Juu ya Juu, nikionyesha uwezo mkubwa wa Kiingereza katika kusoma, kusikiliza, kuelewa na kuwasiliana."
-      },
-      "advanced_diploma": {
-        "title": "Diploma ya Juu katika Teknolojia ya Habari",
-        "issuer": "RP Tumba",
-        "meta": "Daraja la Kwanza",
-        "description": "Nilikamilisha Diploma ya Juu katika Teknolojia ya Habari kwa heshima ya Daraja la Kwanza, ikijumuisha mifumo ya TEHAMA, programu na utatuzi wa matatizo ya kiufundi."
-      },
-      "secondary_diploma": {
-        "title": "Diploma A2 katika Ukuzaji wa Programu",
-        "issuer": "Lycée Sainte Alexandre Sauli de Muhura",
-        "meta": "Alama: A",
-        "description": "Nilikamilisha Diploma A2 katika Ukuzaji wa Programu kwa misingi imara ya upangaji programu, mitandao na usimamizi wa hifadhidata."
-      },
-      "transcript": {
-        "title": "Rekodi ya Masomo katika Teknolojia ya Habari",
-        "issuer": "RP Tumba",
-        "meta": "Rekodi ya Kitaaluma",
-        "description": "Rekodi rasmi ya masomo inayoorodhesha moduli, mikopo na matokeo ya programu ya Teknolojia ya Habari."
       }
     }
   },

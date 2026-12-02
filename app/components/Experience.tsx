@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { Briefcase, GraduationCap, MapPin, Building2 } from 'lucide-react'
+import { Briefcase, GraduationCap, MapPin, Building2, FileText, ExternalLink } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
 
 export default function Experience() {
@@ -78,6 +78,12 @@ export default function Experience() {
       description: t('experience.items.bright.description'),
       skills: [t('experience.skill_tags.education'), t('experience.skill_tags.networking'), t('experience.skill_tags.code_teaching')],
     },
+  ]
+
+  const documents = [
+    { key: 'advanced_diploma', file: '/diplomas/advanced-diploma-in-information-technology.pdf' },
+    { key: 'secondary_diploma', file: '/diplomas/secondary-diploma-in-software-development.pdf' },
+    { key: 'transcript', file: '/diplomas/transcript-in-information-technology.pdf' },
   ]
 
   useEffect(() => {
@@ -252,6 +258,38 @@ export default function Experience() {
                     </div>
                   </div>
                 ))}
+
+                {/* Diplomas & Documents */}
+                <div className="mt-2">
+                  <h4 className="text-lg font-semibold text-white mb-4">
+                    {t('experience.documents.title')}
+                  </h4>
+                  <div className="flex flex-col gap-3">
+                    {documents.map((doc) => (
+                      <a
+                        key={doc.key}
+                        href={doc.file}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="glass rounded-xl p-4 flex items-center gap-4 transition-all duration-700"
+                        style={{ transitionDelay: `${documents.indexOf(doc) * 100}ms` }}
+                      >
+                        <div className="w-10 h-10 rounded-lg bg-primary-500/10 flex items-center justify-center flex-shrink-0">
+                          <FileText className="w-5 h-5 text-primary-400" />
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <p className="font-medium text-white truncate">
+                            {t(`experience.documents.items.${doc.key}.title`)}
+                          </p>
+                          <p className="text-xs text-gray-400 truncate">
+                            {t(`experience.documents.items.${doc.key}.issuer`)} · {t(`experience.documents.items.${doc.key}.meta`)}
+                          </p>
+                        </div>
+                        <ExternalLink className="w-4 h-4 text-gray-400 flex-shrink-0" />
+                      </a>
+                    ))}
+                  </div>
+                </div>
               </div>
             </div>
           </div>

@@ -253,14 +253,36 @@
         "period": "",
         "description": "Éducation complète au codage intégrée aux concepts de réseau, préparant les étudiants à des carrières technologiques."
       }
+    },
+    "documents": {
+      "title": "Diplômes & Documents",
+      "view": "Voir le Document",
+      "items": {
+        "advanced_diploma": {
+          "title": "Diplôme Avancé en Technologie de l'Information",
+          "issuer": "RP Tumba",
+          "meta": "Première Classe",
+          "description": "Obtention du Diplôme Avancé en Technologie de l'Information avec mention Première Classe, couvrant les systèmes informatiques, la programmation et la résolution technique de problèmes."
+        },
+        "secondary_diploma": {
+          "title": "Diplôme A2 en Développement de Logiciels",
+          "issuer": "Lycée Sainte Alexandre Sauli de Muhura",
+          "meta": "Note : A",
+          "description": "Obtention du Diplôme A2 en Développement de Logiciels avec de solides bases en programmation, réseaux et gestion de bases de données."
+        },
+        "transcript": {
+          "title": "Relevé de Notes en Technologie de l'Information",
+          "issuer": "RP Tumba",
+          "meta": "Relevé Académique",
+          "description": "Relevé de notes officiel listant les modules, crédits et résultats du programme de Technologie de l'Information."
+        }
+      }
     }
   },
   "certificates": {
     "title": "Certificats",
-    "title_highlight": "& Documents",
-    "subtitle": "Documents académiques, diplômes et certificats professionnels.",
+    "subtitle": "Certificats et accréditations professionnels.",
     "featured_badge": "Certificat Professionnel",
-    "documents_title": "Documents Académiques",
     "view": "Voir le Document",
     "items": {
       "ef_set": {
@@ -268,24 +290,6 @@
         "issuer": "EF Education First",
         "level": "Niveau 16 – Avancé Supérieur",
         "description": "Obtention du certificat d'anglais EF SET niveau 16 – Avancé Supérieur, démontrant une forte maîtrise de l'anglais en lecture, écoute, compréhension et communication."
-      },
-      "advanced_diploma": {
-        "title": "Diplôme Avancé en Technologie de l'Information",
-        "issuer": "RP Tumba",
-        "meta": "Première Classe",
-        "description": "Obtention du Diplôme Avancé en Technologie de l'Information avec mention Première Classe, couvrant les systèmes informatiques, la programmation et la résolution technique de problèmes."
-      },
-      "secondary_diploma": {
-        "title": "Diplôme A2 en Développement de Logiciels",
-        "issuer": "Lycée Sainte Alexandre Sauli de Muhura",
-        "meta": "Note : A",
-        "description": "Obtention du Diplôme A2 en Développement de Logiciels avec de solides bases en programmation, réseaux et gestion de bases de données."
-      },
-      "transcript": {
-        "title": "Relevé de Notes en Technologie de l'Information",
-        "issuer": "RP Tumba",
-        "meta": "Relevé Académique",
-        "description": "Relevé de notes officiel listant les modules, crédits et résultats du programme de Technologie de l'Information."
       }
     }
   },
