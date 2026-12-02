@@ -1,6 +1,6 @@
 'use client'
 
-import { Github, Linkedin, Mail, ChevronDown, Terminal, X, Facebook, Instagram, MessageCircle } from 'lucide-react'
+import { Github, Linkedin, Mail, ChevronDown, Terminal, X, Facebook, Instagram, MessageCircle, Download, Eye } from 'lucide-react'
 import { useTheme } from './ThemeProvider'
 import { useLanguage } from './LanguageProvider'
 
@@ -53,7 +53,7 @@ export default function Hero() {
               {t('hero.description')}
             </p>
 
-            {/* CTA Button */}
+            {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row items-center lg:items-start gap-3 sm:gap-4 mb-8 sm:mb-12 animate-slide-up" style={{ animationDelay: '0.3s' }}>
               {/* CTA Button - Same style in both modes: primary-500 bg, white text */}
               <a
@@ -66,6 +66,33 @@ export default function Hero() {
                 className="px-6 sm:px-8 py-3 bg-primary-500 hover:bg-primary-600 text-white rounded-lg font-medium transition-all duration-200 hover:scale-105 w-full sm:w-auto text-center shadow-lg shadow-primary-500/25"
               >
                 {t('hero.cta')}
+              </a>
+
+              {/* Download Resume - saves the PDF in place */}
+              <a
+                href="/resume.pdf"
+                download="KWIZERISEZERANO-Resume.pdf"
+                className={`flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-lg font-medium transition-all duration-200 hover:scale-105 w-full sm:w-auto text-center ${
+                  isDark
+                    ? 'glass text-white hover:border-primary-500/50'
+                    : 'bg-white border border-gray-200 text-gray-900 hover:border-primary-500/50 shadow-sm'
+                }`}
+              >
+                <Download className="w-4 h-4" />
+                {t('hero.download_resume')}
+              </a>
+
+              {/* View Resume - opens the PDF in a new tab */}
+              <a
+                href="/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-medium transition-colors duration-200 w-full sm:w-auto text-center ${
+                  isDark ? 'text-gray-300 hover:text-primary-400' : 'text-gray-600 hover:text-primary-600'
+                }`}
+              >
+                <Eye className="w-4 h-4" />
+                {t('hero.view_resume')}
               </a>
             </div>
 

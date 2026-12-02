@@ -18,7 +18,9 @@
     "surname": "ZERANO",
     "description": "Umukannyi wa porogaramu uzobereye muri microservices no mu iterambere rya backend, ufite ubumenyi muri Go, Fiber, Python, Node.js, PHP, Java na Flutter. Gukora sisitemu zaguka, zitekanye kandi zikora neza hakoreshejwe KrakenD, REST APIs, PostgreSQL, MySQL, Redis na Docker.",
     "cta": "Ibyerekeye Njye",
-    "scroll": "Manuka hasi"
+    "scroll": "Manuka hasi",
+    "download_resume": "Kuramo Umwirondoro",
+    "view_resume": "Reba"
   },
   "about": {
     "title": "Ibyerekeye",

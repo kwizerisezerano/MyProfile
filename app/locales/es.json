@@ -18,7 +18,9 @@
     "surname": "ZERANO",
     "description": "Desarrollador de software especializado en microservicios y desarrollo backend, con experiencia en Go, Fiber, Python, Node.js, PHP, Java y Flutter. Construyendo sistemas escalables, seguros y eficientes con KrakenD, API REST, PostgreSQL, MySQL, Redis y Docker.",
     "cta": "Sobre mí",
-    "scroll": "Desplázate hacia abajo"
+    "scroll": "Desplázate hacia abajo",
+    "download_resume": "Descargar CV",
+    "view_resume": "Ver"
   },
   "about": {
     "title": "Sobre",

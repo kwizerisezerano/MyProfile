@@ -18,7 +18,9 @@
     "surname": "ZERANO",
     "description": "माइक्रोसर्विसेज़ और बैकएंड विकास में विशेषज्ञता रखने वाले सॉफ्टवेयर डेवलपर, जिन्हें Go, Fiber, Python, Node.js, PHP, Java और Flutter की विशेषज्ञता है। KrakenD, REST API, PostgreSQL, MySQL, Redis और Docker के साथ स्केलेबल, सुरक्षित और कुशल सिस्टम बनाना।",
     "cta": "मेरे बारे में",
-    "scroll": "नीचे स्क्रॉल करें"
+    "scroll": "नीचे स्क्रॉल करें",
+    "download_resume": "रिज़्यूमे डाउनलोड करें",
+    "view_resume": "देखें"
   },
   "about": {
     "title": "मेरे",

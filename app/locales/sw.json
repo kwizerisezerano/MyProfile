@@ -18,7 +18,9 @@
     "surname": "ZERANO",
     "description": "Msanidi wa programu aliyebobea katika microservices na maendeleo ya backend, mwenye utaalam katika Go, Fiber, Python, Node.js, PHP, Java na Flutter. Kujenga mifumo inayoweza kupanuka, salama na yenye ufanisi kwa KrakenD, REST APIs, PostgreSQL, MySQL, Redis na Docker.",
     "cta": "Kuhusu Mimi",
-    "scroll": "Sogeza chini"
+    "scroll": "Sogeza chini",
+    "download_resume": "Pakua Wasifu",
+    "view_resume": "Ona"
   },
   "about": {
     "title": "Kuhusu",
