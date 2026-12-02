@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 import { ExternalLink, Github, ArrowUpRight, Star, Store, BarChart3 } from 'lucide-react'
 import { useTheme } from './ThemeProvider'
 import { useLanguage } from './LanguageProvider'
@@ -276,16 +277,12 @@ export default function Projects() {
 
         {/* CTA Buttons - Same style in both modes: primary-500 bg, white text */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center mt-12">
-          <a
-            href="#contact"
-            onClick={(e) => {
-              e.preventDefault()
-              document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })
-            }}
+          <Link
+            href="/contact"
             className="inline-flex items-center justify-center gap-2 px-8 py-3 rounded-full bg-primary-500 hover:bg-primary-600 text-white font-medium transition-all duration-300 shadow-lg shadow-primary-500/25"
           >
             {t('projects.cta_discuss')}
-          </a>
+          </Link>
           <a
             href="https://github.com/kwizerisezerano"
             target="_blank"
