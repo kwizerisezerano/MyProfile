@@ -15,6 +15,7 @@ const navItems = [
   { name: 'navigation.services', href: '/services' },
   { name: 'navigation.projects', href: '/projects' },
   { name: 'navigation.experience', href: '/experience' },
+  { name: 'navigation.certificates', href: '/certificates' },
   { name: 'navigation.contributions', href: '/contributions' },
   { name: 'navigation.contact', href: '/contact' },
 ]
@@ -47,7 +48,7 @@ export default function Navigation() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-6">
+          <div className="hidden md:flex items-center gap-4 xl:gap-6">
             {navItems.map((item) => (
               item.name === 'navigation.contact' ? (
                 <Link

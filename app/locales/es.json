@@ -7,6 +7,7 @@
     "services": "Servicios",
     "projects": "Proyectos",
     "experience": "Experiencia",
+    "certificates": "Certificados",
     "contributions": "Contribuciones",
     "contact": "Contacto"
   },
@@ -251,6 +252,40 @@
         "location": "",
         "period": "",
         "description": "Brindó una educación integral en programación integrada con conceptos de redes, preparando a los estudiantes para carreras tecnológicas."
+      }
+    }
+  },
+  "certificates": {
+    "title": "Certificados",
+    "title_highlight": "& Documentos",
+    "subtitle": "Documentos académicos, títulos y certificados profesionales.",
+    "featured_badge": "Certificado Profesional",
+    "documents_title": "Documentos Académicos",
+    "view": "Ver Documento",
+    "items": {
+      "ef_set": {
+        "title": "Certificado de Inglés EF SET",
+        "issuer": "EF Education First",
+        "level": "Nivel 16 – Avanzado Superior",
+        "description": "Obtuve el Certificado de Inglés EF SET Nivel 16 – Avanzado Superior, demostrando un sólido dominio del inglés en lectura, escucha, comprensión y comunicación."
+      },
+      "advanced_diploma": {
+        "title": "Diploma Avanzado en Tecnología de la Información",
+        "issuer": "RP Tumba",
+        "meta": "Primera Clase",
+        "description": "Completé el Diploma Avanzado en Tecnología de la Información con honores de Primera Clase, abarcando sistemas informáticos, programación y resolución técnica de problemas."
+      },
+      "secondary_diploma": {
+        "title": "Diploma A2 en Desarrollo de Software",
+        "issuer": "Lycée Sainte Alexandre Sauli de Muhura",
+        "meta": "Nota: A",
+        "description": "Completé el Diploma A2 en Desarrollo de Software con sólidas bases en programación, redes y gestión de bases de datos."
+      },
+      "transcript": {
+        "title": "Expediente Académico en Tecnología de la Información",
+        "issuer": "RP Tumba",
+        "meta": "Registro Académico",
+        "description": "Expediente académico oficial que detalla los módulos, créditos y resultados del programa de Tecnología de la Información."
       }
     }
   },
