@@ -11,6 +11,7 @@ const config: Config = {
     extend: {
       screens: {
         'xs': '375px', // Extra small screens like iPhone SE
+        'nav': '1440px', // Show the full horizontal menu only once it can use the full container width
       },
       colors: {
         primary: {

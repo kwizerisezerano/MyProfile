@@ -49,9 +49,9 @@ export default function Navigation() {
           </Link>
 
           {/* Centered desktop navigation */}
-          <div className="hidden xl:flex flex-1 min-w-0 justify-center px-4">
+          <div className="hidden nav:flex flex-1 min-w-0 justify-center px-4">
             {/* Scrollable links (fits any language length) */}
-            <div className="flex items-center gap-3 lg:gap-5 min-w-0 overflow-x-auto whitespace-nowrap [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+            <div className="flex items-center gap-x-3 min-w-0 overflow-x-auto whitespace-nowrap [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
               {navItems
                 .filter((item) => item.name !== 'navigation.contact')
                 .map((item) => (
@@ -59,7 +59,7 @@ export default function Navigation() {
                     key={item.name}
                     href={item.href}
                     onClick={() => setIsOpen(false)}
-                    className={`shrink-0 whitespace-nowrap transition-colors duration-200 text-sm font-medium ${
+                    className={`shrink-0 whitespace-nowrap transition-colors duration-200 text-[13px] font-medium ${
                       pathname === item.href
                         ? 'text-primary-400'
                         : isDark ? 'text-gray-300 hover:text-primary-400' : 'text-gray-600 hover:text-primary-600'
@@ -72,7 +72,7 @@ export default function Navigation() {
           </div>
 
           {/* Pinned controls (always visible, never cut off) */}
-          <div className="hidden xl:flex items-center gap-2 lg:gap-3 shrink-0">
+          <div className="hidden nav:flex items-center gap-2 lg:gap-3 shrink-0">
             <Link
               href="/contact"
               onClick={() => setIsOpen(false)}
@@ -104,7 +104,7 @@ export default function Navigation() {
           </div>
 
           {/* Mobile Menu Button & Theme Toggle */}
-          <div className="xl:hidden flex items-center gap-2">
+          <div className="nav:hidden flex items-center gap-2">
             <LanguageSwitcher />
             <button
               onClick={toggleTheme}
@@ -134,7 +134,7 @@ export default function Navigation() {
         {/* Mobile Navigation */}
         {isOpen && (
           <div
-            className={`xl:hidden mt-3 rounded-2xl border px-4 py-3 shadow-2xl backdrop-blur-xl ${
+            className={`nav:hidden mt-3 rounded-2xl border px-4 py-3 shadow-2xl backdrop-blur-xl ${
               isDark
                 ? 'bg-dark-900/95 border-dark-700'
                 : 'bg-white/95 border-gray-200 shadow-gray-300/70'
