@@ -43,45 +43,50 @@ export default function Navigation() {
     >
       <div className="max-w-[90rem] mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
         <div className="flex items-center justify-between gap-6 lg:gap-10 xl:gap-16">
-          <Link href="/" className={`flex items-center gap-2 font-bold text-xl ${isDark ? 'text-white' : 'text-gray-900'}`}>
+          <Link href="/" className={`flex items-center gap-2 shrink-0 font-bold text-xl ${isDark ? 'text-white' : 'text-gray-900'}`}>
             <Code2 className="w-8 h-8 text-primary-400" />
             <span className="hidden sm:block">KWIZERISEZERANO</span>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-3 xl:gap-5">
-            {navItems.map((item) => (
-              item.name === 'navigation.contact' ? (
-                <Link
-                  key={item.name}
-                  href={item.href}
-                  onClick={() => setIsOpen(false)}
-                  className="px-4 py-2 bg-primary-500 hover:bg-primary-600 text-white text-sm font-medium rounded-lg transition-colors duration-200 shadow-lg shadow-primary-500/25"
-                >
-                  {t(item.name)}
-                </Link>
-              ) : (
-                <Link
-                  key={item.name}
-                  href={item.href}
-                  onClick={() => setIsOpen(false)}
-                  className={`transition-colors duration-200 text-sm font-medium ${
-                    pathname === item.href
-                      ? 'text-primary-400'
-                      : isDark ? 'text-gray-300 hover:text-primary-400' : 'text-gray-600 hover:text-primary-600'
-                  }`}
-                >
-                  {t(item.name)}
-                </Link>
-              )
-            ))}
+          <div className="hidden md:flex items-center gap-2 lg:gap-3 flex-1 min-w-0 justify-end">
+            {/* Scrollable links (fits any language length) */}
+            <div className="flex items-center gap-3 lg:gap-5 min-w-0 overflow-x-auto whitespace-nowrap [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+              {navItems
+                .filter((item) => item.name !== 'navigation.contact')
+                .map((item) => (
+                  <Link
+                    key={item.name}
+                    href={item.href}
+                    onClick={() => setIsOpen(false)}
+                    className={`shrink-0 whitespace-nowrap transition-colors duration-200 text-sm font-medium ${
+                      pathname === item.href
+                        ? 'text-primary-400'
+                        : isDark ? 'text-gray-300 hover:text-primary-400' : 'text-gray-600 hover:text-primary-600'
+                    }`}
+                  >
+                    {t(item.name)}
+                  </Link>
+                ))}
+            </div>
 
-            <div className="h-6 w-px bg-dark-700" />
-            <LanguageSwitcher />
+            {/* Pinned controls (always visible, never cut off) */}
+            <Link
+              href="/contact"
+              onClick={() => setIsOpen(false)}
+              className="shrink-0 px-4 py-2 bg-primary-500 hover:bg-primary-600 text-white text-sm font-medium rounded-lg transition-colors duration-200 shadow-lg shadow-primary-500/25"
+            >
+              {t('navigation.contact')}
+            </Link>
+
+            <div className="h-6 w-px bg-dark-700 shrink-0" />
+            <div className="shrink-0">
+              <LanguageSwitcher />
+            </div>
 
             <button
               onClick={toggleTheme}
-              className={`p-2 rounded-lg transition-colors duration-200 ${isDark ? 'glass hover:bg-primary-500/20' : 'bg-white border border-gray-200 hover:bg-primary-50 shadow-sm'}`}
+              className={`shrink-0 p-2 rounded-lg transition-colors duration-200 ${isDark ? 'glass hover:bg-primary-500/20' : 'bg-white border border-gray-200 hover:bg-primary-50 shadow-sm'}`}
               aria-label="Toggle theme"
             >
               {mounted ? (
