@@ -41,15 +41,15 @@ export default function Navigation() {
         scrolled ? 'glass py-3' : 'bg-transparent py-5'
       }`}
     >
-      <div className="max-w-[90rem] mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
-        <div className="flex items-center justify-between gap-6 lg:gap-10 xl:gap-16">
+      <div className="max-w-[90rem] mx-auto px-6 sm:px-8 lg:px-10 xl:px-12">
+        <div className="flex items-center justify-between gap-4">
           <Link href="/" className={`flex items-center gap-2 shrink-0 font-bold text-xl ${isDark ? 'text-white' : 'text-gray-900'}`}>
             <Code2 className="w-8 h-8 text-primary-400" />
             <span className="hidden sm:block">KWIZERISEZERANO</span>
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-2 lg:gap-3 flex-1 min-w-0 justify-end">
+          {/* Centered desktop navigation */}
+          <div className="hidden xl:flex flex-1 min-w-0 justify-center px-4">
             {/* Scrollable links (fits any language length) */}
             <div className="flex items-center gap-3 lg:gap-5 min-w-0 overflow-x-auto whitespace-nowrap [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
               {navItems
@@ -69,8 +69,10 @@ export default function Navigation() {
                   </Link>
                 ))}
             </div>
+          </div>
 
-            {/* Pinned controls (always visible, never cut off) */}
+          {/* Pinned controls (always visible, never cut off) */}
+          <div className="hidden xl:flex items-center gap-2 lg:gap-3 shrink-0">
             <Link
               href="/contact"
               onClick={() => setIsOpen(false)}
@@ -102,7 +104,7 @@ export default function Navigation() {
           </div>
 
           {/* Mobile Menu Button & Theme Toggle */}
-          <div className="md:hidden flex items-center gap-2">
+          <div className="xl:hidden flex items-center gap-2">
             <LanguageSwitcher />
             <button
               onClick={toggleTheme}
@@ -132,7 +134,7 @@ export default function Navigation() {
         {/* Mobile Navigation */}
         {isOpen && (
           <div
-            className={`md:hidden mt-3 rounded-2xl border px-4 py-3 shadow-2xl backdrop-blur-xl ${
+            className={`xl:hidden mt-3 rounded-2xl border px-4 py-3 shadow-2xl backdrop-blur-xl ${
               isDark
                 ? 'bg-dark-900/95 border-dark-700'
                 : 'bg-white/95 border-gray-200 shadow-gray-300/70'
