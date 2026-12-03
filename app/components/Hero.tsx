@@ -87,8 +87,10 @@ export default function Hero() {
                 href="/resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-medium transition-colors duration-200 w-full sm:w-auto text-center ${
-                  isDark ? 'text-gray-300 hover:text-primary-400' : 'text-gray-600 hover:text-primary-600'
+                className={`flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-lg font-medium transition-all duration-200 hover:scale-105 w-full sm:w-auto text-center ${
+                  isDark
+                    ? 'glass text-white hover:border-primary-500/50'
+                    : 'bg-white border border-gray-200 text-gray-900 hover:border-primary-500/50 shadow-sm'
                 }`}
               >
                 <Eye className="w-4 h-4" />
