@@ -30,7 +30,7 @@ export default function Projects() {
       title: t('projects.items.zentrix.title'),
       description: t('projects.items.zentrix.description'),
       longDescription: t('projects.items.zentrix.longDescription'),
-      image: '/images/projects/zentrix.jpg',
+      image: '/images/projects/zentrix.png',
       tags: ['Web Apps', 'Mobile Apps', 'Backend APIs', 'Enterprise'],
       link: 'https://zentrix-technologies-delta.vercel.app/',
       featured: true
