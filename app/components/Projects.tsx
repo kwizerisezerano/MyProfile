@@ -26,6 +26,26 @@ export default function Projects() {
 
   const projects: Project[] = [
     {
+      id: 11,
+      title: t('projects.items.zentrix.title'),
+      description: t('projects.items.zentrix.description'),
+      longDescription: t('projects.items.zentrix.longDescription'),
+      image: '/images/projects/zentrix.jpg',
+      tags: ['Web Apps', 'Mobile Apps', 'Backend APIs', 'Enterprise'],
+      link: 'https://zentrix-technologies-delta.vercel.app/',
+      featured: true
+    },
+    {
+      id: 10,
+      title: t('projects.items.elysephane.title'),
+      description: t('projects.items.elysephane.description'),
+      longDescription: t('projects.items.elysephane.longDescription'),
+      image: '/images/projects/elyseprofile.png',
+      tags: ['Portfolio', 'Personal Website', 'Responsive Design', 'Vercel'],
+      link: 'https://elysephane-profile.vercel.app/',
+      featured: true
+    },
+    {
       id: 1,
       title: t('projects.items.leazi.title'),
       description: t('projects.items.leazi.description'),
@@ -36,6 +56,26 @@ export default function Projects() {
       featured: true
     },
     {
+      id: 9,
+      title: t('projects.items.elverbuena.title'),
+      description: t('projects.items.elverbuena.description'),
+      longDescription: t('projects.items.elverbuena.longDescription'),
+      image: '/images/projects/elbuvela project profiile.jpg',
+      tags: ['Graphic Design', 'UI Design', 'Portfolio', 'Branding'],
+      link: 'https://el-verbuena-portifolio-git-main-robertmugabos-projects.vercel.app/',
+      featured: true
+    },
+    {
+      id: 5,
+      title: t('projects.items.menya.title'),
+      description: t('projects.items.menya.description'),
+      longDescription: t('projects.items.menya.longDescription'),
+      image: '/images/projects/menyatech.jpg',
+      tags: ['Education', 'LMS', 'React', 'Node.js', 'MongoDB'],
+      link: '#',
+      featured: true
+    },
+    {
       id: 2,
       title: t('projects.items.tontinehub.title'),
       description: t('projects.items.tontinehub.description'),
@@ -43,16 +83,6 @@ export default function Projects() {
       image: '/images/projects/tontinehub.jpg',
       tags: ['FinTech', 'Savings', 'React', 'Node.js', 'PostgreSQL'],
       link: '#',
-      featured: true
-    },
-    {
-      id: 3,
-      title: t('projects.items.geco.title'),
-      description: t('projects.items.geco.description'),
-      longDescription: t('projects.items.geco.longDescription'),
-      image: '/images/projects/gecorwanda.jpg',
-      tags: ['Healthcare', 'React', 'Next.js', 'Non-profit'],
-      link: 'https://www.gecorwanda.com/',
       featured: true
     },
     {
@@ -67,33 +97,13 @@ export default function Projects() {
       featured: true
     },
     {
-      id: 5,
-      title: t('projects.items.menya.title'),
-      description: t('projects.items.menya.description'),
-      longDescription: t('projects.items.menya.longDescription'),
-      image: '/images/projects/menyatech.jpg',
-      tags: ['Education', 'LMS', 'React', 'Node.js', 'MongoDB'],
+      id: 3,
+      title: t('projects.items.geco.title'),
+      description: t('projects.items.geco.description'),
+      longDescription: t('projects.items.geco.longDescription'),
+      image: '/images/projects/gecorwanda.jpg',
+      tags: ['Healthcare', 'React', 'Next.js', 'Non-profit'],
       link: '#',
-      featured: true
-    },
-    {
-      id: 9,
-      title: t('projects.items.elverbuena.title'),
-      description: t('projects.items.elverbuena.description'),
-      longDescription: t('projects.items.elverbuena.longDescription'),
-      image: '/images/projects/elbuvela project profiile.jpg',
-      tags: ['Graphic Design', 'UI Design', 'Portfolio', 'Branding'],
-      link: 'https://el-verbuena-portifolio-git-main-robertmugabos-projects.vercel.app/',
-      featured: true
-    },
-    {
-      id: 10,
-      title: t('projects.items.elysephane.title'),
-      description: t('projects.items.elysephane.description'),
-      longDescription: t('projects.items.elysephane.longDescription'),
-      image: '/images/projects/elyseprofile.png',
-      tags: ['Portfolio', 'Personal Website', 'Responsive Design', 'Vercel'],
-      link: 'https://elysephane-profile.vercel.app/',
       featured: true
     },
     {
