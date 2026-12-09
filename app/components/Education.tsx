@@ -37,9 +37,9 @@ export default function Education() {
   ]
 
   const documents = [
-    { key: 'advanced_diploma', file: '/diplomas/advanced-diploma-in-information-technology.pdf' },
-    { key: 'secondary_diploma', file: '/diplomas/secondary-diploma-in-software-development.pdf' },
-    { key: 'transcript', file: '/diplomas/transcript-in-information-technology.pdf' },
+    { key: 'advanced_diploma', file: '/view/diplomas/advanced-diploma-in-information-technology.pdf' },
+    { key: 'secondary_diploma', file: '/view/diplomas/secondary-diploma-in-software-development.pdf' },
+    { key: 'transcript', file: '/view/diplomas/transcript-in-information-technology.pdf' },
   ]
 
   useEffect(() => {

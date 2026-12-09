@@ -14,7 +14,7 @@ export default function Certificates() {
     issuer: t('certificates.items.ef_set.issuer'),
     level: t('certificates.items.ef_set.level'),
     description: t('certificates.items.ef_set.description'),
-    file: '/certificates/ef-set-english-level-16-upper-advanced.pdf',
+    file: '/view/certificates/ef-set-english-level-16-upper-advanced.pdf',
   }
 
   return (
