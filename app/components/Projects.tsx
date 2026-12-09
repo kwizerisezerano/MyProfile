@@ -87,6 +87,16 @@ export default function Projects() {
       featured: true
     },
     {
+      id: 10,
+      title: t('projects.items.elysephane.title'),
+      description: t('projects.items.elysephane.description'),
+      longDescription: t('projects.items.elysephane.longDescription'),
+      image: '/images/projects/elyseprofile.png',
+      tags: ['Portfolio', 'Personal Website', 'Responsive Design', 'Vercel'],
+      link: 'https://elysephane-profile.vercel.app/',
+      featured: true
+    },
+    {
       id: 7,
       title: t('projects.items.marketspot.title'),
       description: t('projects.items.marketspot.description'),

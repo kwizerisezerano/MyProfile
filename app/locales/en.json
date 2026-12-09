@@ -171,6 +171,11 @@
         "title": "El Verbuena",
         "description": "Graphic & UI Designer Portfolio",
         "longDescription": "A modern and elegant portfolio website for a Graphic and UI Designer, showcasing creative works, branding projects, and visual design expertise. Built with a clean aesthetic that reflects the designer's creative identity."
+      },
+      "elysephane": {
+        "title": "Elysephane Mfitimana Profile",
+        "description": "Electrical & Mechatronics Technician Portfolio",
+        "longDescription": "A professional portfolio website for Elysephane Mfitimana, an Electrical and Mechatronics Technician with an Advanced Diploma in Mechatronics Technology. Features skills, experience, education, certificates, and contact information in a modern, responsive design."
       }
     }
   },
